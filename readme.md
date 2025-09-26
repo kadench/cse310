@@ -5,8 +5,8 @@ Inside this portfolio, you will find all the work I do throughout the semester i
 ### Table of Contents
 |                  Portfolio Content                  |   Project Quicklinks    |
 |:-----------------------------------------:|:-----:|
-| [Class Portfolio Overview (you're here)](readme.md)| [Website](kadench.github.io/cse-310/index.html)|
-| [Individual Sprint 1 Page](kadench.github.io/cse-310/week1_sprint/index.html)| [What Movie is The Score From?](kadench.github.io/cse-310/week1_sprint/sc_to_movie.html)|
+| [Class Portfolio Overview (you're here)](readme.md)| [Website](kadench.github.io/cse310/index.html)|
+| [Individual Sprint 1 Page](kadench.github.io/cse310/spr1/index.html)| [What Movie is The Score From?](kadench.github.io/cse310/week1_sprint/sc_to_movie.html)|
 | [Individual Sprint 2 Page]()   | [Project](#)|
 | [Individual Sprint 3 Page]()   | [Project](#)|
 | [Individual Sprint 4 Page]()   | [Project](#)|
